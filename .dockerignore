@@ -1,0 +1,49 @@
+# Git
+.git/
+.gitignore
+
+# Byte-compiled / optimized / DLL files
+**/__pycache__/
+**/*.py[cod]
+
+# Caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+.env
+.venv/
+venv/
+
+# IDEs
+.idea/
+.vscode/
+
+# Docs / markdown (keep runtime OpenAPI spec via explicit COPY)
+*.md
+!README.md
+
+# Local data & logs
+datastore/
+test-datastore/
+*.log
+*.tmp
+tmp/
+temp/
+
+# Secrets / certs
+*.pem
+*.key
+*.crt
+proxies.json
+
+# Misc
+*.pdf
+chrome.json
+profile_output.prof

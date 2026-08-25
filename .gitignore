@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+**/__pycache__/
+**/*.py[cod]
+*$py.class
+
+# Caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environment
+.env
+.env.*
+.venv/
+venv/
+.python-version
+
+# IDEs / editors
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Datastore & runtime data
+datastore/
+test-datastore/
+*.log
+*.tmp
+tmp/
+temp/
+
+# Docker / local overrides
+docker-compose.override.yml
+
+# Certificates / secrets
+*.pem
+*.key
+*.crt
+proxies.json
+
+# OS / misc junk
+*.bak
+*.orig
+profile_output.prof
