@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-08-25T08:00:00+08:00",
+  "watches": [
+    {
+      "id": "w-001",
+      "title": "示例商品页 - 限量耳机",
+      "url": "https://example.com/item/1",
+      "changed": true,
+      "change_summary": "价格由 199 变为 179，库存状态由无货变为有货",
+      "tags": ["price", "urgent"],
+      "last_checked": "2026-08-25T07:55:00+08:00"
+    },
+    {
+      "id": "w-002",
+      "title": "示例商品页 - 机械键盘",
+      "url": "https://example.com/item/2",
+      "changed": true,
+      "change_summary": "商品描述新增「限时包邮」字样",
+      "tags": ["content"],
+      "last_checked": "2026-08-25T07:50:00+08:00"
+    },
+    {
+      "id": "w-003",
+      "title": "新闻首页 - 科技版",
+      "url": "https://example.com/news/tech",
+      "changed": false,
+      "change_summary": "",
+      "tags": ["news"],
+      "last_checked": "2026-08-25T07:45:00+08:00"
+    },
+    {
+      "id": "w-004",
+      "title": "竞品商品页 - 4K 显示器",
+      "url": "https://example.com/item/4",
+      "changed": true,
+      "change_summary": "价格由 2499 变为 2299",
+      "tags": ["price", "competitor"],
+      "last_checked": "2026-08-25T07:40:00+08:00"
+    },
+    {
+      "id": "w-005",
+      "title": "文档站点 - API 参考",
+      "url": "https://example.com/docs/api",
+      "changed": true,
+      "change_summary": "新增 /v2/reports 接口说明",
+      "tags": ["docs", "urgent"],
+      "last_checked": "2026-08-25T07:30:00+08:00"
+    }
+  ]
+}
