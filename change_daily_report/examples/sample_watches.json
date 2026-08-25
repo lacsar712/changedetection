@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-08-25T08:00:00+08:00",
+  "watches": [
+    {
+      "id": "w-001",
+      "title": "示例商品页-蓝牙耳机",
+      "url": "https://example.com/item/1",
+      "changed": true,
+      "change_summary": "价格由 199 变为 179，库存状态由“缺货”变为“有货”",
+      "tags": ["price", "urgent"],
+      "last_checked": "2026-08-25T07:55:00+08:00"
+    },
+    {
+      "id": "w-002",
+      "title": "示例商品页-机械键盘",
+      "url": "https://example.com/item/2",
+      "changed": true,
+      "change_summary": "标题文案更新：新增“限时特惠”字样",
+      "tags": ["price"],
+      "last_checked": "2026-08-25T07:50:00+08:00"
+    },
+    {
+      "id": "w-003",
+      "title": "技术博客-RSS 订阅源",
+      "url": "https://blog.example.com/feed.xml",
+      "changed": true,
+      "change_summary": "新增 1 篇文章：《变更检测最佳实践》",
+      "tags": ["news", "blog"],
+      "last_checked": "2026-08-25T07:40:00+08:00"
+    },
+    {
+      "id": "w-004",
+      "title": "企业官网公告页",
+      "url": "https://corp.example.com/notices",
+      "changed": false,
+      "change_summary": null,
+      "tags": ["notice"],
+      "last_checked": "2026-08-25T07:30:00+08:00"
+    },
+    {
+      "id": "w-005",
+      "title": "开源项目 Release 页",
+      "url": "https://example.org/releases",
+      "changed": true,
+      "change_summary": "发布新版本 v2.3.0",
+      "last_checked": "2026-08-25T07:20:00+08:00"
+    }
+  ]
+}
