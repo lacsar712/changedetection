@@ -1,0 +1,5 @@
+{
+  "required_tags": ["price"],
+  "title_keyword": "商品",
+  "webhook_url": null
+}
