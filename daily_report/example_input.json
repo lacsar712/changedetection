@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-08-25T08:00:00+08:00",
+  "watches": [
+    {
+      "id": "w-001",
+      "title": "示例商品页",
+      "url": "https://example.com/item/1",
+      "changed": true,
+      "change_summary": "价格由 199 变为 179",
+      "tags": ["price", "urgent"],
+      "last_checked": "2026-08-25T07:55:00+08:00"
+    },
+    {
+      "id": "w-002",
+      "title": "竞品新闻页",
+      "url": "https://example.com/news/42",
+      "changed": true,
+      "change_summary": "新增一篇发布会报道",
+      "tags": ["news"],
+      "last_checked": "2026-08-25T07:50:00+08:00"
+    },
+    {
+      "id": "w-003",
+      "title": "官网首页",
+      "url": "https://example.com/",
+      "changed": false,
+      "change_summary": "",
+      "tags": ["homepage"],
+      "last_checked": "2026-08-25T07:45:00+08:00"
+    },
+    {
+      "id": "w-004",
+      "title": "示例商品页 - 库存",
+      "url": "https://example.com/item/1/stock",
+      "changed": true,
+      "change_summary": "库存由有货变为缺货",
+      "tags": ["stock"],
+      "last_checked": "2026-08-25T07:58:00+08:00"
+    }
+  ]
+}
